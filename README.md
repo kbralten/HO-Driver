@@ -12,3 +12,4 @@ There are two major blocks plus a support:
     - There is a pin connection for a switch on `SW1` which controls the motor direction.
 3. There is a basic `7805` based voltage regulator to create the digital VDD off the input voltage.
 
+<img width="1751" height="1162" alt="image" src="https://github.com/user-attachments/assets/e1307f62-869a-431d-80b1-afdad2b8ff1c" />
